@@ -1,0 +1,23 @@
+body{
+    background: #e3afe3;
+    margin-left: 300px;
+    font-size: 18px;
+}
+input{
+    border-radius: 7px;
+    background-color: black;
+    color: white;
+    width: 300px;
+    height: 30px;
+}
+.box{
+    font-size: 8px;
+    width: 25px;
+}
+
+textarea{
+    background: #000;
+    width: 300px;
+    height: 150px;
+    color: white;
+}

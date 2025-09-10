@@ -1,0 +1,26 @@
+body{
+    background: #e5bbbb;
+}
+nav{
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content:space-around ;
+    background: #000;
+    color: white;
+    height: 80px;
+}
+ul{
+    list-style-type: none;
+}
+.mydiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+}
+img{
+    
+    width: 50px;
+}

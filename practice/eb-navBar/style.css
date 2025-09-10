@@ -1,0 +1,54 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}
+.firstNav{
+    margin-top: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border: 1px solid black;
+    background: #779af1;
+    height: 20px;
+}
+
+span{
+    font-size: 12px;
+    
+}
+svg{
+    margin-top: 3px;
+}
+.secondNav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+    background: #000;
+    gap: 100px;
+   
+}
+img{
+    margin: 10px;
+    padding-left: 10px;
+}
+.myul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: rgb(244, 238, 238);
+    text-decoration: none;
+}
+button{
+    background: #000;
+    border: 1px solid white;
+    border-radius: 2px;
+    color: whitesmoke;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}

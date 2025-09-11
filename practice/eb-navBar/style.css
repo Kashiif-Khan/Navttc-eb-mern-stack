@@ -25,7 +25,8 @@ svg{
     align-items: center;
     height: 70px;
     background: #000;
-    gap: 100px;
+    /* gap: 100px */
+
    
 }
 img{
@@ -42,6 +43,7 @@ img{
     text-decoration: none;
 }
 button{
+    margin: 0 50px 0 10px;
     background: #000;
     border: 1px solid white;
     border-radius: 2px;

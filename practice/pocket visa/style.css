@@ -1,0 +1,334 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ===== Top Blue Nav ===== */
+.navOne {
+  height: 20px;
+  width: 100%;
+  background-color: blue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+}
+.divLeft{
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.divCenter{
+    margin-left: 20px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.navOne span,
+.navOne a {
+  color: white;
+  font-size: 13px;
+  margin-left: 8px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+
+.navOne img {
+  margin-right: 5px;
+}
+
+/* ===== White Sticky Nav ===== */
+.navTwo {
+  height: 80px;
+  width: 100%;
+  background-color: #fff;
+  border-bottom: 2px solid red;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+
+  position: sticky;  /* Sticky navbar */
+  top: 0;
+  z-index: 1;
+}
+
+.logo img {
+  height: 60px;
+}
+
+/* ===== Links Section ===== */
+.links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.ul-li {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.ul-li li a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+}
+
+/* ==
+.links img {
+  width: 20px;
+  cursor: pointer;
+}
+
+/* ===== Button ===== */
+.btn1 button {
+  background-color: blue;
+  color: white;
+  height: 35px;
+  width: 120px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ===== Main Section ===== */
+.main {
+  background-image: url("resources/bg-image.jpg");
+  background-size: cover;
+  background-position: center;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 1000px;
+  position: relative;
+  z-index: -1;
+}
+.content{
+    padding-top: 25%;
+    margin-left: 20px;
+    position: absolute;
+}
+.content>h1{
+    /* margin-top: 30%; */
+    margin-left: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 400;
+    background: #0056d6;
+    border-radius: 40px;
+    width: 35%;
+    height: 50px;
+    color: #fff;
+}
+
+.content>h2{
+    font-size: 42px;
+    font-weight: 600;
+    /* margin-bottom: 10px; */
+    margin: 20px;
+
+}
+
+.content h3 {
+  font-size: 38px;
+  font-weight: 700;
+  color: #0056d6; 
+  margin-bottom: 15px;
+  margin: 0 0 20px 20px;
+}
+.content p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+  margin: 0 0 20px 20px;
+}
+.divBtn{
+    margin-left: 20px;
+    gap: 20px;
+}
+.btn2{
+    background-color: #0056d6;
+    height: 60px;
+    width: 120px;
+    color: #fff;
+    font-size: 17px;
+    border-radius: 30px;
+    padding: 10px;
+}
+.btn3{
+    height: 60px;
+    width: 120px;
+    color: black;
+    font-size: 17px;
+    border-radius: 30px;
+    padding: 10px;
+}
+.slider{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 400px;
+    gap: 20px;
+    position: relative;
+    top: 85%;
+    z-index: 1;
+    /* background-color: rgba(0, 0, 0, 0.6); */
+}
+
+.card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    height: 320px;
+    width: 18%;
+    gap: 20px;
+    background: #fff;
+    border-top: 1px solid #0056d6;
+    z-index: -1;
+    padding:20px ;
+}
+.card>img{
+    width: 180px;
+    border-radius: 70%;
+}
+.card>a{
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
+}
+.aboutDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 100px;
+  background-color: #fff;
+  gap: 50px;
+  margin-bottom: 30px;
+}
+
+.imageDiv img {
+  width: 500px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.contentDiv {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.innerContent h2 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0056d6;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.innerContent h3 {
+  font-size: 28px;
+  font-weight: 400;
+  margin: 5px 0;
+}
+
+.innerContent h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.innerContent p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+  margin-top: 10px;
+}
+
+.innerContentTwo {
+  display: flex;
+  gap: 40px;
+  margin-top: 20px;
+}
+
+.visaConsultation,
+.travelBusiness {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* flex-direction: column; */
+  gap: 8px;
+  max-width: 200px;
+  margin-top: 30px ;
+}
+
+.visaConsultation h3,
+.travelBusiness h3 {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.visaConsultation p,
+.travelBusiness p {
+  font-size: 14px;
+  color: #444;
+}
+
+.aboutBtnDiv button {
+  padding: 12px 30px;
+  background-color: #0056d6;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+
+  font-size: 20px;
+  margin-top: 50px;
+}
+.aboutBtnDiv button:hover {
+  background-color: #000000;
+}
+
+/* .our-services{
+
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  height: 900px;
+  border: 1px solid red;
+  background: #ef8686;
+  gap: 20px;
+}
+.our-services-divs{
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10;
+  background: #ec4040;
+  border: 2px solid greenyellow;
+  width: 90%;
+  height: 650px;
+}
+.our-services-divs>our-services-div{
+  width: 20%;
+  height: 300px;
+  background: #000;
+  gap: 5px;
+} */
+
